@@ -28,3 +28,8 @@ ORM is used for relational databases (like MySQL and PostgreSQL), while ODM is u
 * Flexible Data: ODMs work with NoSQL databases, which are better suited for unstructured or semi-structured data.
 * Dynamic Schema: Unlike relational databases, NoSQL databases allow for flexible schemas. We don’t need to define the structure of the data in advance.
 * Document-Based: Data is stored as documents (similar to JSON objects), making it easier to store complex and nested data structures.
+
+![image](https://github.com/user-attachments/assets/92157c57-92f4-4423-be2e-c4171e6d72e6)
+
+
+
