@@ -1,0 +1,1 @@
+**Pug and EJS** are both template engines used to render HTML in Node.js applications, but they differ significantly in syntax, structure, and usage. Here’s a breakdown of the key differences:
