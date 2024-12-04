@@ -31,5 +31,8 @@ ORM is used for relational databases (like MySQL and PostgreSQL), while ODM is u
 
 ![image](https://github.com/user-attachments/assets/92157c57-92f4-4423-be2e-c4171e6d72e6)
 
+![image](https://github.com/user-attachments/assets/08a56c4e-6f55-47fb-acce-5d996f12119a)
+
+
 
 
